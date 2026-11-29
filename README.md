@@ -46,13 +46,13 @@ pip install -r requirements.txt
 ## 🐍 Versão do Python e módulos
 
 - Python: 3.13.7
-- matminer==0.10.1
-- matplotlib==3.11.1
-- numpy==2.5.2
-- optuna==4.5.0
-- pandas==2.3.3
-- scikit-learn==1.9.0
-- seaborn==0.13.2
+- matminer: 0.10.1
+- matplotlib: 3.11.1
+- numpy: 2.5.2
+- optuna: 4.5.0
+- pandas: 2.3.3
+- scikit-learn: 1.9.0
+- seaborn: 0.13.2
 
 
 ## 📄 Licença
@@ -83,4 +83,5 @@ Leia o arquivo `LICENSE` para mais detalhes.
         <b>Carlos Gabriel</b>
       </a>
     </td>
-  <td></table>
+  <td>
+</table>
