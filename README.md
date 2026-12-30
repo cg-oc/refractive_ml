@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="figures/cabecalho_transp.png" alt="Cabeçalho" width="100%">
+  <img src="figures/cabecalho_transp_.png" alt="Cabeçalho" width="100%">
 </div>
 
 # A otimização de hiperparâmetros aplicada para a modelagem do índice de refração 
